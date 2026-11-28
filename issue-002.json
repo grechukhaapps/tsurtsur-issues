@@ -1,0 +1,51 @@
+{
+  "id": "issue-002",
+  "number": 2,
+  "series": "thematic",
+  "seriesNumber": null,
+  "title": "Перший сніг",
+  "theme": "Зима, форми, лічба",
+  "coverColorHex": "E9B44C",
+  "isFree": false,
+  "priceText": "$1,99",
+  "stickerName": "Сніжинка",
+  "stickerSymbol": "snowflake",
+  "scenes": [
+    {
+      "id": "s01",
+      "kind": "cover",
+      "title": "Перший сніг",
+      "voiceText": "Дивись, Цурчику, перший сніг!"
+    },
+    {
+      "id": "s02",
+      "kind": "story",
+      "title": "Історія",
+      "voiceText": "Уранці все подвірʼя стало біле-біле…"
+    },
+    {
+      "id": "s03",
+      "kind": "trace",
+      "title": "Обведення",
+      "voiceText": "Обведи пальчиком сніжинку."
+    },
+    {
+      "id": "s04",
+      "kind": "count",
+      "title": "Лічба",
+      "voiceText": "Порахуй сніжинки на рукавичці."
+    },
+    {
+      "id": "s05",
+      "kind": "finale",
+      "title": "Наліпка!",
+      "voiceText": "Чудово! Тримай наліпку в альбом."
+    },
+    {
+      "id": "s06",
+      "kind": "parents",
+      "title": "Для батьків",
+      "voiceText": "У цьому випуску: форми, лічба, зима. Поговоріть: що ми вдягаємо взимку?"
+    }
+  ]
+}

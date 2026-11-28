@@ -1,0 +1,51 @@
+{
+  "id": "issue-001",
+  "number": 1,
+  "series": "thematic",
+  "seriesNumber": 2,
+  "title": "У лісі",
+  "theme": "Ліс, кольори, увага",
+  "coverColorHex": "7FB3C8",
+  "isFree": false,
+  "priceText": "$1,99",
+  "stickerName": "Лисичка",
+  "stickerSymbol": "leaf.fill",
+  "scenes": [
+    {
+      "id": "s01",
+      "kind": "cover",
+      "title": "У лісі",
+      "voiceText": "Привіт! Сьогодні ми йдемо до лісу!"
+    },
+    {
+      "id": "s02",
+      "kind": "story",
+      "title": "Історія",
+      "voiceText": "Цурчик зібрав кошик і пішов стежкою…"
+    },
+    {
+      "id": "s03",
+      "kind": "find",
+      "title": "Знайди й тапни",
+      "voiceText": "Знайди всі грибочки під деревами."
+    },
+    {
+      "id": "s04",
+      "kind": "trace",
+      "title": "Обведення",
+      "voiceText": "Обведи пальчиком стежку між ялинками."
+    },
+    {
+      "id": "s05",
+      "kind": "finale",
+      "title": "Наліпка!",
+      "voiceText": "Молодець! Тримай наліпку в альбом."
+    },
+    {
+      "id": "s06",
+      "kind": "parents",
+      "title": "Для батьків",
+      "voiceText": "У цьому випуску: кольори, увага, ліс. Поговоріть: що росте в лісі, а що — ні?"
+    }
+  ]
+}
