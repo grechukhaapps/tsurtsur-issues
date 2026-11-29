@@ -145,7 +145,8 @@
      "image": "item-doghouse.png",
      "x": 0.78,
      "y": 0.64,
-     "scale": 1.0
+     "scale": 1.0,
+     "label": "Будка"
     }
    ],
    "decoys": null,
@@ -796,7 +797,8 @@
      "image": "item-wateringcan.png",
      "x": 0.1,
      "y": 0.6,
-     "scale": 0.85
+     "scale": 0.85,
+     "label": "Лійка"
     }
    ],
    "decoys": null,
