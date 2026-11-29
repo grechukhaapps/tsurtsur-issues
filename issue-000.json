@@ -17,7 +17,7 @@
    "title": "Знайомство",
    "voiceText": "Кукуріку! Чуєш? Це півник будить ферму. Привіт! Я дідусь Тарас, а це — бабуся Ганна. Сьогодні ми готуємося до Свята осені! Ходімо пошукаємо, хто живе на нашій фермі. І не забувай: на кожному екрані сховане яблучко — збери їх усі у кошик!",
    "voiceFile": "voice-s01.m4a",
-   "background": "bg-yard.png",
+   "background": "bg-farmhouse.png",
    "heroImage": "char-grandpa.png",
    "goalImage": "char-grandma.png",
    "apples": [
@@ -27,7 +27,24 @@
     }
    ],
    "items": null,
-   "decoys": null,
+   "decoys": [
+    {
+     "id": "dog",
+     "label": "Песик",
+     "image": "item-dog.png",
+     "x": 0.14,
+     "y": 0.72,
+     "scale": 0.85
+    },
+    {
+     "id": "cat",
+     "label": "Котик",
+     "image": "item-cat.png",
+     "x": 0.88,
+     "y": 0.74,
+     "scale": 0.6
+    }
+   ],
    "traceKind": null,
    "mazeSize": null,
    "mazeSeed": null,
