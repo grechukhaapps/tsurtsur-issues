@@ -1,23 +1,11 @@
 {
-  "version": 1,
-  "issues": [
-    {
-      "id": "issue-000",
-      "number": 0,
-      "packageFile": "issue-000.json",
-      "packageVersion": 1
-    },
-    {
-      "id": "issue-001",
-      "number": 1,
-      "packageFile": "issue-001.json",
-      "packageVersion": 1
-    },
-    {
-      "id": "issue-002",
-      "number": 2,
-      "packageFile": "issue-002.json",
-      "packageVersion": 1
-    }
-  ]
+ "version": 1,
+ "issues": [
+  {
+   "id": "issue-000",
+   "number": 0,
+   "packageFile": "issue-000.json",
+   "packageVersion": 21
+  }
+ ]
 }

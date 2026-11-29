@@ -1,75 +1,1631 @@
 {
-  "id": "issue-000",
-  "number": 0,
-  "series": "intro",
-  "seriesNumber": null,
-  "title": "На фермі",
-  "theme": "Тварини, лічба до 5, голоси тварин",
-  "coverColorHex": "7FA36B",
-  "isFree": true,
-  "priceText": "",
-  "stickerName": "Корівка",
-  "stickerSymbol": "pawprint.fill",
-  "scenes": [
+ "id": "issue-000",
+ "number": 0,
+ "series": "intro",
+ "seriesNumber": null,
+ "title": "На фермі",
+ "theme": "Тварини, овочі й варення: один день на фермі",
+ "coverColorHex": "#7FB069",
+ "isFree": true,
+ "priceText": "Безкоштовно",
+ "stickerName": "Кошик яблук",
+ "stickerSymbol": "basket.fill",
+ "scenes": [
+  {
+   "id": "s01",
+   "kind": "story",
+   "title": "Знайомство",
+   "voiceText": "Кукуріку! Чуєш? Це півник будить ферму. Привіт! Я дідусь Тарас, а це — бабуся Ганна. Сьогодні ми готуємося до Свята осені! Ходімо пошукаємо, хто живе на нашій фермі. І не забувай: на кожному екрані сховане яблучко — збери їх усі у кошик!",
+   "voiceFile": "voice-s01.m4a",
+   "background": "bg-yard.png",
+   "heroImage": "char-grandpa.png",
+   "goalImage": "char-grandma.png",
+   "apples": [
     {
-      "id": "s01",
-      "kind": "cover",
-      "title": "На фермі",
-      "voiceText": "Привіт! Я Цурчик. Сьогодні ми їдемо на ферму!"
-    },
-    {
-      "id": "s02",
-      "kind": "story",
-      "title": "Історія",
-      "voiceText": "Жила-була квочка, і в неї було пʼятеро курчат…"
-    },
-    {
-      "id": "s03",
-      "kind": "maze",
-      "title": "Лабіринт",
-      "voiceText": "Допоможи курчаткові дійти до квочки."
-    },
-    {
-      "id": "s04",
-      "kind": "trace",
-      "title": "Обведення",
-      "voiceText": "Проведи пальчиком по стежці-хвильці до квочки."
-    },
-    {
-      "id": "s05",
-      "kind": "find",
-      "title": "Знайди й тапни",
-      "voiceText": "Знайди на малюнку всіх курчат і торкнися кожного."
-    },
-    {
-      "id": "s06",
-      "kind": "count",
-      "title": "Лічба",
-      "voiceText": "Порахуй, скільки яєчок у гнізді."
-    },
-    {
-      "id": "s07",
-      "kind": "logic",
-      "title": "Що зайве?",
-      "voiceText": "Хто тут не з ферми? Подумай і торкнися."
-    },
-    {
-      "id": "s08",
-      "kind": "movement",
-      "title": "Руханка",
-      "voiceText": "А тепер пострибай, як курчатко!"
-    },
-    {
-      "id": "s09",
-      "kind": "finale",
-      "title": "Наліпка!",
-      "voiceText": "Ти пройшов увесь випуск! Тримай наліпку в альбом."
-    },
-    {
-      "id": "s10",
-      "kind": "parents",
-      "title": "Для батьків",
-      "voiceText": "У цьому випуску дитина тренувала: дрібну моторику (обведення, лабіринт), лічбу до 5, увагу й логіку. Поговоріть увечері: хто живе на фермі?"
+     "x": 0.88,
+     "y": 0.3
     }
-  ]
+   ],
+   "items": null,
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "stopScenes": null,
+   "task": null,
+   "tale": null,
+   "showBasket": null,
+   "hero": null
+  },
+  {
+   "id": "s02",
+   "kind": "story",
+   "title": "Подвірʼя",
+   "voiceText": "Ми на подвірʼї. Дивись: котик Мурчик вийшов на полювання! Він тихенько підкрадається до мишки. Натисни на котика і мишку — послухай цікавинки, а потім озвуч їх сам: як каже котик? А як пищить мишка?",
+   "voiceFile": "voice-s02.m4a",
+   "background": "bg-yard.png",
+   "apples": [
+    {
+     "x": 0.1,
+     "y": 0.82
+    }
+   ],
+   "items": [
+    {
+     "id": "cat",
+     "emoji": null,
+     "symbol": null,
+     "label": "Котик",
+     "fact": "Це котик Мурчик. Він живе у нас на подвірʼї і ловить мишей, щоб ті не гризли зерно.",
+     "correct": null,
+     "x": 0.34,
+     "y": 0.6,
+     "image": "item-cat.png",
+     "scale": null,
+     "facts": [
+      "Це котик Мурчик. Він живе у нас на подвірʼї і ловить мишей, щоб ті не гризли зерно.",
+      "Котик уміє муркотіти, коли йому добре. А ще він спить аж пів дня!"
+     ]
+    },
+    {
+     "id": "mouse",
+     "emoji": null,
+     "symbol": null,
+     "label": "Мишка",
+     "fact": "Це мишка. Вона маленька і дуже швидка. Мишка живе у нірці під коморою і гризе зерно.",
+     "correct": null,
+     "x": 0.7,
+     "y": 0.7,
+     "image": "item-mouse.png",
+     "scale": 0.55,
+     "facts": [
+      "Це мишка. Вона маленька і дуже швидка. Мишка живе у нірці під коморою і гризе зерно.",
+      "Мишка пищить так тоненько, що її майже не чути. А вусики допомагають їй знаходити дорогу у темряві."
+     ]
+    }
+   ],
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "heroImage": null,
+   "goalImage": null,
+   "stopScenes": null,
+   "task": null,
+   "tale": null,
+   "showBasket": null,
+   "hero": null
+  },
+  {
+   "id": "s03",
+   "kind": "story",
+   "title": "Песик",
+   "voiceText": "А ось і наш охоронець — песик Рябко! Він живе у своїй будці біля воріт і стереже ферму. Натисни на Рябка — послухай про нього, а тоді загавкай, як він!",
+   "voiceFile": "voice-s03.m4a",
+   "background": "bg-yard.png",
+   "apples": [
+    {
+     "x": 0.85,
+     "y": 0.8
+    }
+   ],
+   "items": [
+    {
+     "id": "dog",
+     "emoji": null,
+     "symbol": null,
+     "label": "Песик",
+     "fact": "Це песик Рябко. Він охороняє ферму і гавкає, коли приходить хтось чужий.",
+     "correct": null,
+     "x": 0.38,
+     "y": 0.64,
+     "image": "item-dog.png",
+     "scale": null,
+     "facts": [
+      "Це песик Рябко. Він охороняє ферму і гавкає, коли приходить хтось чужий.",
+      "Рябко дуже любить, коли його гладять. А ще він уміє давати лапу!"
+     ]
+    },
+    {
+     "id": "doghouse",
+     "image": "item-doghouse.png",
+     "x": 0.78,
+     "y": 0.64,
+     "scale": 1.0
+    }
+   ],
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "heroImage": null,
+   "goalImage": null,
+   "stopScenes": null,
+   "task": null,
+   "tale": null,
+   "showBasket": null,
+   "hero": null
+  },
+  {
+   "id": "s04",
+   "kind": "story",
+   "title": "Хлів",
+   "voiceText": "Ми прийшли до хліва. Тут живе корівка Зірка, а поруч — її телятко. Натисни на них — послухай цікавинки і озвуч: як мукає корівка? А телятко?",
+   "voiceFile": "voice-s04.m4a",
+   "background": "bg-barn.png",
+   "apples": [
+    {
+     "x": 0.9,
+     "y": 0.55
+    }
+   ],
+   "items": [
+    {
+     "id": "cow",
+     "emoji": null,
+     "symbol": null,
+     "label": "Корівка",
+     "fact": "Це корівка Зірка. Вона живе у хліві, їсть сіно і траву, а нам дає молоко.",
+     "correct": null,
+     "x": 0.32,
+     "y": 0.6,
+     "image": "item-cow.png",
+     "scale": null,
+     "facts": [
+      "Це корівка Зірка. Вона живе у хліві, їсть сіно і траву, а нам дає молоко.",
+      "Корівка жує цілий день — навіть коли відпочиває, її щелепи рухаються: так вона пережовує травичку вдруге!"
+     ]
+    },
+    {
+     "id": "calf",
+     "emoji": null,
+     "symbol": null,
+     "label": "Телятко",
+     "fact": "Це телятко — дитинча корівки. Воно пʼє мамине молоко і швидко росте.",
+     "correct": null,
+     "x": 0.67,
+     "y": 0.68,
+     "image": "item-calf.png",
+     "scale": 0.8,
+     "facts": [
+      "Це телятко — дитинча корівки. Воно пʼє мамине молоко і швидко росте.",
+      "Телятко дуже грайливе: воно підстрибує і бігає довкола мами."
+     ]
+    }
+   ],
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "heroImage": null,
+   "goalImage": null,
+   "stopScenes": null,
+   "task": null,
+   "tale": null,
+   "showBasket": null,
+   "hero": null
+  },
+  {
+   "id": "s05",
+   "kind": "maze",
+   "title": "Лабіринт",
+   "voiceText": "Ой, телятко відбігло далеко і заблукало між грядками! Проведи його пальчиком до мами-корівки.",
+   "voiceFile": "voice-s05.m4a",
+   "mazeSize": 5,
+   "mazeSeed": 7,
+   "heroImage": "item-calf.png",
+   "goalImage": "item-cow.png",
+   "apples": [
+    {
+     "x": 0.08,
+     "y": 0.12
+    }
+   ],
+   "items": null,
+   "decoys": null,
+   "traceKind": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "background": null,
+   "stopScenes": null,
+   "task": null,
+   "tale": null,
+   "showBasket": null,
+   "hero": null
+  },
+  {
+   "id": "s06",
+   "kind": "story",
+   "title": "Садок",
+   "voiceText": "А це наш садок. Тут під яблунями пасеться кізка з козенятком. Натисни на них — послухай і озвуч!",
+   "voiceFile": "voice-s06.m4a",
+   "background": "bg-orchard.png",
+   "apples": [
+    {
+     "x": 0.82,
+     "y": 0.28
+    }
+   ],
+   "items": [
+    {
+     "id": "goat",
+     "emoji": null,
+     "symbol": null,
+     "label": "Кізка",
+     "fact": "Це кізка. Вона живе у хліві, а вдень пасеться у садку. Кізка їсть травичку і дає молоко.",
+     "correct": null,
+     "x": 0.34,
+     "y": 0.62,
+     "image": "item-goat.png",
+     "scale": null,
+     "facts": [
+      "Це кізка. Вона живе у хліві, а вдень пасеться у садку. Кізка їсть травичку і дає молоко.",
+      "Кізка дуже спритна: вона стає на задні ніжки, щоб дістати найсмачніші листочки з гілок!"
+     ]
+    },
+    {
+     "id": "kidgoat",
+     "emoji": null,
+     "symbol": null,
+     "label": "Козенятко",
+     "fact": "Це козенятко — дитинча кізки. Воно дуже любить стрибати!",
+     "correct": null,
+     "x": 0.65,
+     "y": 0.7,
+     "image": "item-kid-goat.png",
+     "scale": 0.7,
+     "facts": [
+      "Це козенятко — дитинча кізки. Воно дуже любить стрибати!",
+      "Козенятко стрибає і перекидається цілий день — так воно вчиться бути спритним, як мама."
+     ]
+    }
+   ],
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "heroImage": null,
+   "goalImage": null,
+   "stopScenes": null,
+   "task": null,
+   "tale": null,
+   "showBasket": null,
+   "hero": null
+  },
+  {
+   "id": "s07",
+   "kind": "story",
+   "title": "Хто сховався?",
+   "voiceText": "Хтось сховався у садку! Подивись уважно: хто ховається за копицями сіна і за кущем?",
+   "voiceFile": "voice-s07.m4a",
+   "background": "bg-orchard.png",
+   "apples": [
+    {
+     "x": 0.9,
+     "y": 0.3
+    }
+   ],
+   "items": [
+    {
+     "id": "chick",
+     "label": "Курчатко",
+     "x": 0.22,
+     "y": 0.66,
+     "image": "item-chick.png",
+     "scale": 0.8,
+     "hiddenImage": "item-haystack.png"
+    },
+    {
+     "id": "rabbit",
+     "label": "Кролик",
+     "x": 0.55,
+     "y": 0.72,
+     "image": "item-rabbit.png",
+     "scale": 0.9,
+     "hiddenImage": "item-bush.png"
+    },
+    {
+     "id": "cat",
+     "label": "Котик",
+     "x": 0.83,
+     "y": 0.63,
+     "image": "item-cat.png",
+     "scale": 0.85,
+     "hiddenImage": "item-haystack.png"
+    }
+   ],
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "heroImage": null,
+   "goalImage": null,
+   "stopScenes": null,
+   "task": {
+    "type": "tapEach",
+    "itemIds": [
+     "chick",
+     "rabbit",
+     "cat"
+    ]
+   },
+   "tale": null,
+   "showBasket": null,
+   "hero": null
+  },
+  {
+   "id": "s08",
+   "kind": "story",
+   "title": "Конюшня",
+   "voiceText": "Ми у конюшні — домі коника Гріма. Натисни на Гріма — послухай про нього, а тоді поіржи, як він!",
+   "voiceFile": "voice-s08.m4a",
+   "background": "bg-stable2.png",
+   "apples": [
+    {
+     "x": 0.1,
+     "y": 0.6
+    }
+   ],
+   "items": [
+    {
+     "id": "horse",
+     "emoji": null,
+     "symbol": null,
+     "label": "Коник",
+     "fact": "Це коник Грім. Він живе у конюшні, їсть сіно і овес. Грім сильний: він возить великий кошик яблук!",
+     "correct": null,
+     "x": 0.46,
+     "y": 0.62,
+     "image": "item-horse.png",
+     "scale": 1.5,
+     "facts": [
+      "Це коник Грім. Він живе у конюшні, їсть сіно і овес. Грім сильний: він возить великий кошик яблук!",
+      "Коник спить стоячи! А його копита треба підковувати, як взуття, щоб ніжки не боліли."
+     ]
+    },
+    {
+     "id": "hay",
+     "emoji": null,
+     "symbol": null,
+     "label": "сіно",
+     "fact": "Сіно — це суха травичка. Його їдять коник і корівка.",
+     "correct": null,
+     "x": 0.79,
+     "y": 0.68,
+     "image": "item-hay.png",
+     "scale": 0.8
+    }
+   ],
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "heroImage": null,
+   "goalImage": null,
+   "stopScenes": null,
+   "task": null,
+   "tale": null,
+   "showBasket": null,
+   "hero": null
+  },
+  {
+   "id": "s09",
+   "kind": "puzzle",
+   "title": "Пазл: коник",
+   "voiceText": "Ой! Картинка з коником розсипалася на шматочки. Збери її докупи — натискай на шматочки внизу!",
+   "voiceFile": "voice-s09.m4a",
+   "background": "bg-stable2.png",
+   "apples": [
+    {
+     "x": 0.08,
+     "y": 0.35
+    }
+   ],
+   "items": [],
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "heroImage": null,
+   "goalImage": null,
+   "stopScenes": null,
+   "task": null,
+   "tale": null,
+   "showBasket": null,
+   "hero": null,
+   "puzzleImage": "puzzle-horse.png"
+  },
+  {
+   "id": "s10",
+   "kind": "story",
+   "title": "Заднє подвірʼя",
+   "voiceText": "А тут, на задньому подвірʼї, свинка Хрюня ніжиться у багнюці! Натисни на неї — послухай і похрюкай, як вона!",
+   "voiceFile": "voice-s10.m4a",
+   "background": "bg-mud2.png",
+   "apples": [
+    {
+     "x": 0.9,
+     "y": 0.3
+    }
+   ],
+   "items": [
+    {
+     "id": "pig",
+     "emoji": null,
+     "symbol": null,
+     "label": "Свинка",
+     "fact": "Це свинка Хрюня. Вона живе у хлівчику, а вдень гуляє на задньому подвірʼї.",
+     "correct": null,
+     "x": 0.48,
+     "y": 0.7,
+     "image": "item-pig.png",
+     "scale": null,
+     "facts": [
+      "Це свинка Хрюня. Вона живе у хлівчику, а вдень гуляє на задньому подвірʼї.",
+      "Свинка валяється у багнюці не тому, що брудна: багнюка рятує її від сонця і комашок. А чистоту вона любить!"
+     ]
+    }
+   ],
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "heroImage": null,
+   "goalImage": null,
+   "stopScenes": null,
+   "task": null,
+   "tale": null,
+   "showBasket": null,
+   "hero": null
+  },
+  {
+   "id": "s11",
+   "kind": "story",
+   "title": "Курник",
+   "voiceText": "Ми у курнику! Тут живуть курочка, півник і маленькі курчатка. Натисни на курочку і півника — послухай і озвуч їх. А тоді полічи курчаток: натискай на кожного і рахуй уголос!",
+   "voiceFile": "voice-s11.m4a",
+   "background": "bg-coop.png",
+   "apples": [
+    {
+     "x": 0.86,
+     "y": 0.32
+    }
+   ],
+   "items": [
+    {
+     "id": "hen",
+     "emoji": null,
+     "symbol": null,
+     "label": "Курочка",
+     "fact": "Це курочка-квочка. Вона живе у курнику і висиджує яєчка, з яких вилуплюються курчатка.",
+     "correct": null,
+     "x": 0.26,
+     "y": 0.6,
+     "image": "item-hen.png",
+     "scale": null,
+     "facts": [
+      "Це курочка-квочка. Вона живе у курнику і висиджує яєчка, з яких вилуплюються курчатка.",
+      "Квочка кличе курчат: „Ко-ко-ко!“ — і вони біжать до неї звідусіль."
+     ]
+    },
+    {
+     "id": "rooster",
+     "emoji": null,
+     "symbol": null,
+     "label": "Півник",
+     "fact": "Кукуріку! Це півник. Він живе у курнику. Щоранку півник будить усю ферму: „Прокидайтеся, вже ранок!“",
+     "correct": null,
+     "x": 0.52,
+     "y": 0.55,
+     "image": "item-rooster.png",
+     "scale": null,
+     "facts": [
+      "Кукуріку! Це півник. Він живе у курнику. Щоранку півник будить усю ферму: „Прокидайтеся, вже ранок!“",
+      "Півник стереже курочок і курчат. Коли він знаходить зернятко, то кличе їх: „Сюди, сюди, смачненьке!“"
+     ]
+    },
+    {
+     "id": "eggs",
+     "emoji": "🥚",
+     "symbol": null,
+     "label": "яєчка",
+     "x": 0.76,
+     "y": 0.68,
+     "fact": "Яєчка лежать у гнізді. Квочка їх гріє, щоб вилупилися курчатка.",
+     "image": "item-eggs.png",
+     "scale": 0.8
+    },
+    {
+     "id": "chick1",
+     "emoji": null,
+     "symbol": null,
+     "label": "Курчатко",
+     "fact": null,
+     "correct": null,
+     "x": 0.14,
+     "y": 0.8,
+     "image": "item-chick.png",
+     "scale": 0.55
+    },
+    {
+     "id": "chick2",
+     "emoji": null,
+     "symbol": null,
+     "label": "Курчатко",
+     "fact": null,
+     "correct": null,
+     "x": 0.36,
+     "y": 0.86,
+     "image": "item-chick.png",
+     "scale": 0.55
+    },
+    {
+     "id": "chick3",
+     "emoji": null,
+     "symbol": null,
+     "label": "Курчатко",
+     "fact": null,
+     "correct": null,
+     "x": 0.56,
+     "y": 0.8,
+     "image": "item-chick.png",
+     "scale": 0.55
+    },
+    {
+     "id": "chick4",
+     "emoji": null,
+     "symbol": null,
+     "label": "Курчатко",
+     "fact": null,
+     "correct": null,
+     "x": 0.68,
+     "y": 0.87,
+     "image": "item-chick.png",
+     "scale": 0.55
+    },
+    {
+     "id": "chick5",
+     "emoji": null,
+     "symbol": null,
+     "label": "Курчатко",
+     "fact": null,
+     "correct": null,
+     "x": 0.88,
+     "y": 0.83,
+     "image": "item-chick.png",
+     "scale": 0.55
+    }
+   ],
+   "task": {
+    "type": "tapEach",
+    "itemIds": [
+     "chick1",
+     "chick2",
+     "chick3",
+     "chick4",
+     "chick5"
+    ]
+   },
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "heroImage": null,
+   "goalImage": null,
+   "stopScenes": null,
+   "tale": null,
+   "showBasket": null,
+   "hero": null
+  },
+  {
+   "id": "s12",
+   "kind": "story",
+   "title": "Город",
+   "voiceText": "Ось наш город! Рослинки хочуть пити. Візьми лійку і полий кожну рослинку!",
+   "voiceFile": "voice-s12.m4a",
+   "background": "bg-garden2.png",
+   "apples": [
+    {
+     "x": 0.07,
+     "y": 0.38
+    }
+   ],
+   "items": [
+    {
+     "id": "carrot",
+     "emoji": null,
+     "symbol": null,
+     "label": "Морква",
+     "fact": "Це морква. Вона ховається у землі, а надворі видно лише зелене бадилля.",
+     "correct": null,
+     "x": 0.11,
+     "y": 0.78,
+     "image": "item-carrot-plant-gray.png",
+     "scale": 0.95,
+     "facts": [
+      "Це морква. Вона ховається у землі, а надворі видно лише зелене бадилля.",
+      "Морква солодка і хрустка. Від неї очі бачать краще!"
+     ],
+     "doneImage": "item-carrot-plant.png"
+    },
+    {
+     "id": "cucumber",
+     "emoji": null,
+     "symbol": null,
+     "label": "Огірок",
+     "fact": "Це огірок. Він росте на довгих батогах і любить, щоб його поливали.",
+     "correct": null,
+     "x": 0.305,
+     "y": 0.79,
+     "image": "item-cucumber-vine-gray.png",
+     "scale": 0.95,
+     "facts": [
+      "Це огірок. Він росте на довгих батогах і любить, щоб його поливали.",
+      "Огірок майже весь — із води, тому він такий свіжий і хрумкий."
+     ],
+     "doneImage": "item-cucumber-vine.png"
+    },
+    {
+     "id": "tomato",
+     "emoji": null,
+     "symbol": null,
+     "label": "Помідор",
+     "fact": "Це помідор. Спершу він зелений, а як достигне — стає червоним і солодким.",
+     "correct": null,
+     "x": 0.5,
+     "y": 0.77,
+     "image": "item-tomato-bush-gray.png",
+     "scale": 0.95,
+     "facts": [
+      "Це помідор. Спершу він зелений, а як достигне — стає червоним і солодким.",
+      "Помідор — це ягода! Хоч ми й звемо його овочем."
+     ],
+     "doneImage": "item-tomato-bush.png"
+    },
+    {
+     "id": "pumpkin",
+     "emoji": null,
+     "symbol": null,
+     "label": "Гарбуз",
+     "fact": "Це гарбуз — найбільший на городі! Він росте просто на землі.",
+     "correct": null,
+     "x": 0.695,
+     "y": 0.79,
+     "image": "item-pumpkin-vine-gray.png",
+     "scale": 0.95,
+     "facts": [
+      "Це гарбуз — найбільший на городі! Він росте просто на землі.",
+      "З гарбуза бабуся варить смачну кашу, а насіннячко можна підсушити і гризти."
+     ],
+     "doneImage": "item-pumpkin-vine.png"
+    },
+    {
+     "id": "sunflower",
+     "emoji": null,
+     "symbol": null,
+     "label": "Соняшник",
+     "fact": "Це соняшник. Він повертає свою квітку за сонечком цілий день.",
+     "correct": null,
+     "x": 0.895,
+     "y": 0.74,
+     "image": "item-sunflower-gray.png",
+     "scale": 0.9,
+     "facts": [
+      "Це соняшник. Він повертає свою квітку за сонечком цілий день.",
+      "У соняшника всередині — багато насінинок, які люблять і пташки, і діти."
+     ],
+     "doneImage": "item-sunflower.png"
+    },
+    {
+     "id": "wateringcan",
+     "image": "item-wateringcan.png",
+     "x": 0.1,
+     "y": 0.6,
+     "scale": 0.85
+    }
+   ],
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "heroImage": null,
+   "goalImage": null,
+   "stopScenes": null,
+   "task": {
+    "type": "water",
+    "itemIds": [
+     "carrot",
+     "cucumber",
+     "tomato",
+     "pumpkin",
+     "sunflower"
+    ]
+   },
+   "tale": null,
+   "showBasket": null,
+   "hero": null
+  },
+  {
+   "id": "s13",
+   "kind": "choose",
+   "title": "Кролик",
+   "voiceText": "Дивись, хто прибіг до городу! Кролик! Він зголоднів. Погодуй кролика: обери тільки те, що кролики справді їдять.",
+   "voiceFile": "voice-s13.m4a",
+   "background": "bg-garden2.png",
+   "apples": [
+    {
+     "x": 0.08,
+     "y": 0.3
+    }
+   ],
+   "hero": {
+    "id": "rabbit",
+    "emoji": null,
+    "symbol": null,
+    "label": "Кролик",
+    "fact": "Це кролик. Він живе у крільчатнику біля городу і дуже любить моркву.",
+    "correct": null,
+    "x": 0,
+    "y": 0,
+    "image": "item-rabbit.png",
+    "scale": null,
+    "facts": [
+     "Це кролик. Він живе у крільчатнику біля городу і дуже любить моркву.",
+     "У кролика довгі вушка: він чує навіть найтихіші звуки. А зубки у нього ростуть ціле життя, тому він весь час щось гризе!"
+    ]
+   },
+   "items": [
+    {
+     "id": "opt-carrot",
+     "emoji": null,
+     "symbol": null,
+     "label": "Морква",
+     "fact": null,
+     "correct": true,
+     "x": 0,
+     "y": 0,
+     "image": "item-carrot.png",
+     "scale": null
+    },
+    {
+     "id": "opt-apple",
+     "emoji": null,
+     "symbol": null,
+     "label": "Яблуко",
+     "fact": null,
+     "correct": true,
+     "x": 0,
+     "y": 0,
+     "image": "item-apple.png",
+     "scale": null
+    },
+    {
+     "id": "opt-cucumber",
+     "emoji": null,
+     "symbol": null,
+     "label": "Огірок",
+     "fact": null,
+     "correct": true,
+     "x": 0,
+     "y": 0,
+     "image": "item-cucumber.png",
+     "scale": null
+    },
+    {
+     "id": "opt-honey",
+     "emoji": null,
+     "symbol": null,
+     "label": "Мед",
+     "fact": null,
+     "correct": false,
+     "x": 0,
+     "y": 0,
+     "image": "item-honey.png",
+     "scale": null
+    },
+    {
+     "id": "opt-eggs",
+     "emoji": null,
+     "symbol": null,
+     "label": "Яйця",
+     "fact": null,
+     "correct": false,
+     "x": 0,
+     "y": 0,
+     "image": "item-eggs.png",
+     "scale": null
+    },
+    {
+     "id": "opt-jar",
+     "emoji": null,
+     "symbol": null,
+     "label": "Варення",
+     "fact": null,
+     "correct": false,
+     "x": 0,
+     "y": 0,
+     "image": "item-jar.png",
+     "scale": null
+    }
+   ],
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "heroImage": null,
+   "goalImage": null,
+   "stopScenes": null,
+   "task": null,
+   "tale": null,
+   "showBasket": null
+  },
+  {
+   "id": "s14",
+   "kind": "story",
+   "title": "Качка з каченятами",
+   "voiceText": "А ось і ставок! Качка з каченятами пливуть по воді. Натисни на них — послухай і озвуч, як вони говорять!",
+   "voiceFile": "voice-s14.m4a",
+   "background": "bg-pond.png",
+   "apples": [
+    {
+     "x": 0.88,
+     "y": 0.82
+    }
+   ],
+   "items": [
+    {
+     "id": "duck",
+     "emoji": null,
+     "symbol": null,
+     "label": "Качечка",
+     "fact": "Це качечка. Вона живе біля ставка і дуже любить плавати.",
+     "correct": null,
+     "x": 0.34,
+     "y": 0.64,
+     "image": "item-duck-swim.png",
+     "scale": null,
+     "facts": [
+      "Це качечка. Вона живе біля ставка і дуже любить плавати.",
+      "Пірʼячко качечки не мокне: вона змащує його жирком, і вода скочується краплинками."
+     ]
+    },
+    {
+     "id": "ducklings",
+     "emoji": null,
+     "symbol": null,
+     "label": "Каченята",
+     "fact": "Це каченята — діти качечки. Вони скрізь ходять за мамою вервечкою.",
+     "correct": null,
+     "x": 0.64,
+     "y": 0.7,
+     "image": "item-ducklings-swim.png",
+     "scale": 0.85,
+     "facts": [
+      "Це каченята — діти качечки. Вони скрізь ходять за мамою вервечкою.",
+      "Каченята вміють плавати з першого дня життя!"
+     ]
+    }
+   ],
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "heroImage": null,
+   "goalImage": null,
+   "stopScenes": null,
+   "task": null,
+   "tale": null,
+   "showBasket": null,
+   "hero": null
+  },
+  {
+   "id": "s15",
+   "kind": "story",
+   "title": "Пасіка",
+   "voiceText": "Тихенько, ми на пасіці. Тут живуть бджілки. Натисни на бджілку — послухай про неї і подзижчи, як вона. А тоді допоможи бджілкам: посади біля вулика квіти, щоб у них було більше меду!",
+   "voiceFile": "voice-s15.m4a",
+   "background": "bg-apiary.png",
+   "apples": [
+    {
+     "x": 0.9,
+     "y": 0.16
+    }
+   ],
+   "items": [
+    {
+     "id": "bee",
+     "emoji": null,
+     "symbol": null,
+     "label": "Бджілка",
+     "fact": "Це бджілка. Вона живе у вулику з багатьма подружками і збирає нектар із квіток.",
+     "correct": null,
+     "x": 0.3,
+     "y": 0.46,
+     "image": "item-bee.png",
+     "scale": 0.55,
+     "facts": [
+      "Це бджілка. Вона живе у вулику з багатьма подружками і збирає нектар із квіток.",
+      "Бджілка танцює у вулику особливий танець — так вона розповідає подругам, де ростуть квіти!"
+     ]
+    },
+    {
+     "id": "soil1",
+     "emoji": null,
+     "symbol": null,
+     "label": "Грядка",
+     "fact": null,
+     "correct": null,
+     "x": 0.14,
+     "y": 0.76,
+     "image": "item-soil.png",
+     "scale": 0.7,
+     "doneImage": "item-sunflower.png"
+    },
+    {
+     "id": "soil2",
+     "emoji": null,
+     "symbol": null,
+     "label": "Грядка",
+     "fact": null,
+     "correct": null,
+     "x": 0.38,
+     "y": 0.82,
+     "image": "item-soil.png",
+     "scale": 0.7,
+     "doneImage": "item-sunflower.png"
+    },
+    {
+     "id": "soil3",
+     "emoji": null,
+     "symbol": null,
+     "label": "Грядка",
+     "fact": null,
+     "correct": null,
+     "x": 0.62,
+     "y": 0.76,
+     "image": "item-soil.png",
+     "scale": 0.7,
+     "doneImage": "item-sunflower.png"
+    },
+    {
+     "id": "soil4",
+     "emoji": null,
+     "symbol": null,
+     "label": "Грядка",
+     "fact": null,
+     "correct": null,
+     "x": 0.86,
+     "y": 0.81,
+     "image": "item-soil.png",
+     "scale": 0.7,
+     "doneImage": "item-sunflower.png"
+    }
+   ],
+   "task": {
+    "type": "tapEach",
+    "itemIds": [
+     "soil1",
+     "soil2",
+     "soil3",
+     "soil4"
+    ]
+   },
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "heroImage": null,
+   "goalImage": null,
+   "stopScenes": null,
+   "tale": null,
+   "showBasket": null,
+   "hero": null
+  },
+  {
+   "id": "s16",
+   "kind": "story",
+   "title": "Індик",
+   "voiceText": "А це хто такий важний ходить подвірʼям? Індик! Він уміє надуватися, щоб здаватися більшим. Натискай на нього — побачиш, як він виросте!",
+   "voiceFile": "voice-s16.m4a",
+   "background": "bg-yard.png",
+   "apples": [
+    {
+     "x": 0.12,
+     "y": 0.84
+    }
+   ],
+   "items": [
+    {
+     "id": "turkey",
+     "emoji": null,
+     "symbol": null,
+     "label": "Індик",
+     "fact": "Це індик. Він великий і важний, а його хвіст розкривається, як віяло.",
+     "correct": null,
+     "x": 0.48,
+     "y": 0.62,
+     "image": "item-turkey.png",
+     "scale": 1.35,
+     "facts": [
+      "Це індик. Він великий і важний, а його хвіст розкривається, як віяло.",
+      "Індик говорить: „Гуль-гуль-гуль!“ — і надуває щоки, коли хоче здаватися ще більшим."
+     ]
+    }
+   ],
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "heroImage": null,
+   "goalImage": null,
+   "stopScenes": null,
+   "task": {
+    "type": "tapCount",
+    "targetId": "turkey",
+    "count": 5
+   },
+   "tale": null,
+   "showBasket": null,
+   "hero": null
+  },
+  {
+   "id": "s17",
+   "kind": "choose",
+   "title": "Кухня",
+   "voiceText": "Ми повернулися до будинку, а кошик наш — повний яблук! Давай зваримо з бабусею варення. Обери все, що нам для цього треба.",
+   "voiceFile": "voice-s17.m4a",
+   "background": "bg-kitchen.png",
+   "apples": [],
+   "hero": {
+    "id": "basket",
+    "emoji": null,
+    "symbol": null,
+    "label": "Кошик яблук",
+    "fact": null,
+    "correct": null,
+    "x": 0,
+    "y": 0,
+    "image": "item-basket.png",
+    "scale": null
+   },
+   "items": [
+    {
+     "id": "opt-apple2",
+     "emoji": null,
+     "symbol": null,
+     "label": "Яблука",
+     "fact": null,
+     "correct": true,
+     "x": 0,
+     "y": 0,
+     "image": "item-apple.png",
+     "scale": null
+    },
+    {
+     "id": "opt-honey2",
+     "emoji": null,
+     "symbol": null,
+     "label": "Мед",
+     "fact": null,
+     "correct": true,
+     "x": 0,
+     "y": 0,
+     "image": "item-honey.png",
+     "scale": null
+    },
+    {
+     "id": "opt-jar2",
+     "emoji": null,
+     "symbol": null,
+     "label": "Банки",
+     "fact": null,
+     "correct": true,
+     "x": 0,
+     "y": 0,
+     "image": "item-jar.png",
+     "scale": null
+    },
+    {
+     "id": "opt-eggs2",
+     "emoji": null,
+     "symbol": null,
+     "label": "Яйця",
+     "fact": null,
+     "correct": false,
+     "x": 0,
+     "y": 0,
+     "image": "item-eggs.png",
+     "scale": null
+    },
+    {
+     "id": "opt-balloon",
+     "emoji": null,
+     "symbol": null,
+     "label": "Кулька",
+     "fact": null,
+     "correct": false,
+     "x": 0,
+     "y": 0,
+     "image": "item-balloon.png",
+     "scale": null
+    },
+    {
+     "id": "opt-horseshoe",
+     "emoji": null,
+     "symbol": null,
+     "label": "Підкова",
+     "fact": null,
+     "correct": false,
+     "x": 0,
+     "y": 0,
+     "image": "item-horseshoe.png",
+     "scale": null
+    }
+   ],
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "heroImage": null,
+   "goalImage": null,
+   "stopScenes": null,
+   "task": null,
+   "tale": null,
+   "showBasket": null
+  },
+  {
+   "id": "s18",
+   "kind": "sort",
+   "title": "Сортування яблучок",
+   "voiceText": "А тепер посортуй яблучка! Великі — у великий кошик, маленькі — у маленький. Спершу натисни на яблучко, а тоді — на його кошик.",
+   "voiceFile": "voice-s18.m4a",
+   "background": "bg-kitchen.png",
+   "apples": [],
+   "hero": null,
+   "items": [
+    {
+     "id": "applebig0",
+     "label": "Велике яблуко",
+     "x": 0.2,
+     "y": 0.7,
+     "image": "item-apple.png",
+     "scale": 1.15,
+     "group": "big"
+    },
+    {
+     "id": "applebig1",
+     "label": "Велике яблуко",
+     "x": 0.4,
+     "y": 0.7,
+     "image": "item-apple.png",
+     "scale": 1.15,
+     "group": "big"
+    },
+    {
+     "id": "applebig2",
+     "label": "Велике яблуко",
+     "x": 0.6000000000000001,
+     "y": 0.7,
+     "image": "item-apple.png",
+     "scale": 1.15,
+     "group": "big"
+    },
+    {
+     "id": "applesmall0",
+     "label": "Маленьке яблучко",
+     "x": 0.3,
+     "y": 0.85,
+     "image": "item-apple.png",
+     "scale": 0.55,
+     "group": "small"
+    },
+    {
+     "id": "applesmall1",
+     "label": "Маленьке яблучко",
+     "x": 0.5,
+     "y": 0.85,
+     "image": "item-apple.png",
+     "scale": 0.55,
+     "group": "small"
+    },
+    {
+     "id": "applesmall2",
+     "label": "Маленьке яблучко",
+     "x": 0.7,
+     "y": 0.85,
+     "image": "item-apple.png",
+     "scale": 0.55,
+     "group": "small"
+    }
+   ],
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "heroImage": null,
+   "goalImage": null,
+   "stopScenes": null,
+   "task": null,
+   "tale": null,
+   "showBasket": null,
+   "sortZones": [
+    {
+     "id": "big",
+     "image": "item-basket-empty.png",
+     "scale": 1.15
+    },
+    {
+     "id": "small",
+     "image": "item-basket-empty.png",
+     "scale": 0.7
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "kind": "story",
+   "title": "Ставок",
+   "voiceText": "Сьогодні був довгий день. Відпочинемо на ставку: жабки співають пісеньки, а над водою літають бабки. Натисни на жабок і бабок — послухай про них і озвуч. А тоді полічи жабок: натискай на кожну і рахуй!",
+   "voiceFile": "voice-s19.m4a",
+   "background": "bg-pond.png",
+   "apples": [
+    {
+     "x": 0.06,
+     "y": 0.45
+    }
+   ],
+   "items": [
+    {
+     "id": "frog",
+     "emoji": null,
+     "symbol": null,
+     "label": "Жабка",
+     "fact": "Це жабка. Вона живе біля ставка і вміє далеко стрибати.",
+     "correct": null,
+     "x": 0.22,
+     "y": 0.56,
+     "image": "item-frog.png",
+     "scale": 0.85,
+     "facts": [
+      "Це жабка. Вона живе біля ставка і вміє далеко стрибати.",
+      "Жабка співає, надуваючи щічки-міхурці. Увечері на ставку — цілий жабʼячий хор!"
+     ]
+    },
+    {
+     "id": "dragonfly",
+     "emoji": null,
+     "symbol": null,
+     "label": "Бабка",
+     "fact": "Це бабка. Вона літає над водою швидко-швидко і блищить на сонечку.",
+     "correct": null,
+     "x": 0.76,
+     "y": 0.38,
+     "image": "item-dragonfly.png",
+     "scale": 0.7,
+     "facts": [
+      "Це бабка. Вона літає над водою швидко-швидко і блищить на сонечку.",
+      "Бабка вміє літати вперед, назад і зависати на місці, як вертоліт!"
+     ]
+    },
+    {
+     "id": "frog1",
+     "emoji": null,
+     "symbol": null,
+     "label": "Жабка",
+     "fact": null,
+     "correct": null,
+     "x": 0.16,
+     "y": 0.8,
+     "image": "item-frog.png",
+     "scale": 0.6
+    },
+    {
+     "id": "frog2",
+     "emoji": null,
+     "symbol": null,
+     "label": "Жабка",
+     "fact": null,
+     "correct": null,
+     "x": 0.38,
+     "y": 0.87,
+     "image": "item-frog.png",
+     "scale": 0.6
+    },
+    {
+     "id": "frog3",
+     "emoji": null,
+     "symbol": null,
+     "label": "Жабка",
+     "fact": null,
+     "correct": null,
+     "x": 0.6,
+     "y": 0.8,
+     "image": "item-frog.png",
+     "scale": 0.6
+    },
+    {
+     "id": "frog4",
+     "emoji": null,
+     "symbol": null,
+     "label": "Жабка",
+     "fact": null,
+     "correct": null,
+     "x": 0.84,
+     "y": 0.87,
+     "image": "item-frog.png",
+     "scale": 0.6
+    }
+   ],
+   "task": {
+    "type": "tapEach",
+    "itemIds": [
+     "frog1",
+     "frog2",
+     "frog3",
+     "frog4"
+    ]
+   },
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "heroImage": null,
+   "goalImage": null,
+   "stopScenes": null,
+   "tale": null,
+   "showBasket": null,
+   "hero": null
+  },
+  {
+   "id": "s20",
+   "kind": "story",
+   "title": "Додому",
+   "voiceText": "Ми повернулися до будинку. День був довгий і веселий! А тепер сідай зручніше — дідусь і бабуся розкажуть тобі казочку.",
+   "voiceFile": "voice-s20.m4a",
+   "background": "bg-feast.png",
+   "heroImage": "char-grandpa.png",
+   "goalImage": "char-grandma.png",
+   "apples": [],
+   "items": null,
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "stopScenes": null,
+   "task": null,
+   "hero": null
+  },
+  {
+   "id": "s21",
+   "kind": "story",
+   "title": "Казка",
+   "voiceText": "Казка про свято врожаю. Коли настав вечір, уся ферма зібралася за довгим столом: дідусь Тарас і бабуся Ганна, коник Грім і корівка, квочка з курчатками, качечки й жабки зі ставка. Навіть бджілки прилетіли — тихенько, щоб нікого не налякати.",
+   "voiceFile": "voice-s21.m4a",
+   "background": "bg-feast.png",
+   "heroImage": "char-grandpa.png",
+   "goalImage": "char-grandma.png",
+   "tale": true,
+   "apples": [
+    {
+     "x": 0.9,
+     "y": 0.84
+    }
+   ],
+   "items": null,
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "stopScenes": null,
+   "task": null,
+   "showBasket": null,
+   "hero": null
+  },
+  {
+   "id": "s22",
+   "kind": "story",
+   "title": "Казка",
+   "voiceText": "Бабуся налила всім меду до чаю, а дідусь сказав: «Дякую всім, хто працював: і Грімові, що привіз яблука, і корівці за молоко, і бджілкам за мед, і жабкам за пісні». І всі зрозуміли: на фермі кожен важливий — навіть найменше курчатко.",
+   "voiceFile": "voice-s22.m4a",
+   "background": "bg-feast.png",
+   "heroImage": "item-basket.png",
+   "goalImage": "item-honey.png",
+   "tale": true,
+   "apples": [
+    {
+     "x": 0.1,
+     "y": 0.84
+    }
+   ],
+   "items": null,
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "stopScenes": null,
+   "task": null,
+   "showBasket": null,
+   "hero": null
+  },
+  {
+   "id": "s23",
+   "kind": "parents",
+   "title": "Для батьків",
+   "voiceText": "Цей випуск улаштовано як один день на фермі: кожна тваринка має свій екран. Дитина слухає короткі факти (вони чергуються — по два на тваринку), а потім записує звуки тварин власним голосом: після факту знак питання стає мікрофоном. Записи дитини зберігаються лише на цьому телефоні. Дорогою дитина збирає заховані яблучка — по одному на екрані — і лічить курчат та жабок. Офлайн-ідея: на прогулянці озвучуйте тварин, яких бачите, і шукайте «яблучко дня» — щось кругле й червоне.",
+   "voiceFile": "voice-s23.m4a",
+   "items": null,
+   "decoys": null,
+   "traceKind": null,
+   "mazeSize": null,
+   "mazeSeed": null,
+   "goalEmoji": null,
+   "heroEmoji": null,
+   "showQueue": null,
+   "stops": null,
+   "zoneLabel": null,
+   "zoneEmoji": null,
+   "ambienceFile": null,
+   "background": null,
+   "heroImage": null,
+   "goalImage": null,
+   "stopScenes": null,
+   "task": null,
+   "tale": null,
+   "apples": null,
+   "showBasket": null,
+   "hero": null
+  }
+ ]
 }
