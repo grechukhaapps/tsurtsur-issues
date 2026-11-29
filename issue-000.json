@@ -260,7 +260,7 @@
    "zoneLabel": null,
    "zoneEmoji": null,
    "ambienceFile": null,
-   "background": null,
+   "background": "bg-garden2.png",
    "stopScenes": null,
    "task": null,
    "tale": null,
@@ -441,7 +441,8 @@
      "x": 0.79,
      "y": 0.68,
      "image": "item-hay.png",
-     "scale": 0.8
+     "scale": 0.8,
+     "canRecord": false
     }
    ],
    "decoys": null,
@@ -712,16 +713,11 @@
      "emoji": null,
      "symbol": null,
      "label": "Морква",
-     "fact": "Це морква. Вона ховається у землі, а надворі видно лише зелене бадилля.",
      "correct": null,
      "x": 0.11,
      "y": 0.78,
      "image": "item-carrot-plant-gray.png",
      "scale": 0.95,
-     "facts": [
-      "Це морква. Вона ховається у землі, а надворі видно лише зелене бадилля.",
-      "Морква солодка і хрустка. Від неї очі бачать краще!"
-     ],
      "doneImage": "item-carrot-plant.png"
     },
     {
@@ -729,16 +725,11 @@
      "emoji": null,
      "symbol": null,
      "label": "Огірок",
-     "fact": "Це огірок. Він росте на довгих батогах і любить, щоб його поливали.",
      "correct": null,
      "x": 0.305,
      "y": 0.79,
      "image": "item-cucumber-vine-gray.png",
      "scale": 0.95,
-     "facts": [
-      "Це огірок. Він росте на довгих батогах і любить, щоб його поливали.",
-      "Огірок майже весь — із води, тому він такий свіжий і хрумкий."
-     ],
      "doneImage": "item-cucumber-vine.png"
     },
     {
@@ -746,16 +737,11 @@
      "emoji": null,
      "symbol": null,
      "label": "Помідор",
-     "fact": "Це помідор. Спершу він зелений, а як достигне — стає червоним і солодким.",
      "correct": null,
      "x": 0.5,
      "y": 0.77,
      "image": "item-tomato-bush-gray.png",
      "scale": 0.95,
-     "facts": [
-      "Це помідор. Спершу він зелений, а як достигне — стає червоним і солодким.",
-      "Помідор — це ягода! Хоч ми й звемо його овочем."
-     ],
      "doneImage": "item-tomato-bush.png"
     },
     {
@@ -763,16 +749,11 @@
      "emoji": null,
      "symbol": null,
      "label": "Гарбуз",
-     "fact": "Це гарбуз — найбільший на городі! Він росте просто на землі.",
      "correct": null,
      "x": 0.695,
      "y": 0.79,
      "image": "item-pumpkin-vine-gray.png",
      "scale": 0.95,
-     "facts": [
-      "Це гарбуз — найбільший на городі! Він росте просто на землі.",
-      "З гарбуза бабуся варить смачну кашу, а насіннячко можна підсушити і гризти."
-     ],
      "doneImage": "item-pumpkin-vine.png"
     },
     {
@@ -780,16 +761,11 @@
      "emoji": null,
      "symbol": null,
      "label": "Соняшник",
-     "fact": "Це соняшник. Він повертає свою квітку за сонечком цілий день.",
      "correct": null,
      "x": 0.895,
      "y": 0.74,
      "image": "item-sunflower-gray.png",
      "scale": 0.9,
-     "facts": [
-      "Це соняшник. Він повертає свою квітку за сонечком цілий день.",
-      "У соняшника всередині — багато насінинок, які люблять і пташки, і діти."
-     ],
      "doneImage": "item-sunflower.png"
     },
     {
